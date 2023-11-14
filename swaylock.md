@@ -46,6 +46,8 @@ exec swaylock -f -F -c 000000
 ```
 then changing `swayidle.sh` to pass `slow` or `fast` as appropriate:
 ```sh
+#!/bin/bash
+set -eufo pipefail
 lock=swaylock.sh
 exec swayidle -w \
      timeout 300 "$lock slow" \
